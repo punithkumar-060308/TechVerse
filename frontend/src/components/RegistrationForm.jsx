@@ -38,7 +38,7 @@ function RegistrationForm() {
 
   try {
     const response = await fetch(
-      "http://localhost:2206/api/registrations",
+      "https://techverse-apxw.onrender.com/api/registrations",
       {
         method: "POST",
         headers: {
